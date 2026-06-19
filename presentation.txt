@@ -1,1 +1,5 @@
-Nom : jean Dupont - filiere : informatique
+Nom : jean Dupont - filiere : informatique(promo 2026)
+competence :
+-hml
+-git
+-python
